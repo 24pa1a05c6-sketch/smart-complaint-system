@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+<div class="topbar">
+    <h2 id="welcome"></h2>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<div class="container glass">
+
+    <h2>Submit Complaint</h2>
+
+    <select id="category">
+        <option>Electricity</option>
+        <option>Water</option>
+        <option>WiFi</option>
+        <option>Cleaning</option>
+        <option>Other</option>
+    </select>
+
+    <input id="issue" placeholder="Describe your issue">
+
+    <button onclick="addComplaint()">Submit</button>
+
+    <h2>Your Complaints</h2>
+    <div id="list"></div>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
